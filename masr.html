@@ -40,51 +40,17 @@ footer{border-top:1px solid #ffffff10;padding:22px 0;font-size:.8rem;color:var(-
   <div class="price"><span id="p-book">600</span> جنيه <small>شامل التوصيل لأي مكان في مصر</small></div>
   <ul class="facts">
    <li>🎁 <b>هدية:</b> النسخة الإلكترونية كاملة تصلك على واتساب بعد استلام كتابك.</li>
-   <li>📖 <b>ابدأ القراءة الآن:</b> بعد الطلب مباشرة تختار باباً كاملاً من الكتاب وتحمّله فوراً، حتى يصلك كتابك.</li>
+   <li>📖 <b>ابدأ القراءة الآن:</b> اختر باباً كاملاً من الكتاب وتحمّله فوراً، حتى يصلك كتابك.</li>
    <li>الدفع عند الاستلام: كاش أو فودافون كاش.</li>
    <li>السعر <b>600 جنيه شامل الشحن</b> لجميع محافظات مصر، دون أي رسوم إضافية.</li>
    <li>التوصيل: خلال يوم في القاهرة، ومن يومين إلى ثلاثة أيام في المحافظات.</li>
    <li>تُرسل نسختك من دار إنجاز، الناشر الرسمي في مصر.</li>
   </ul>
   <a class="ask" href="https://wa.me/966579269526?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%B9%D9%86%20%D9%83%D8%AA%D8%A7%D8%A8%20%C2%AB%D9%87%D9%86%D8%AF%D8%B3%D8%A9%20%D8%A7%D9%84%D9%8A%D9%82%D9%8A%D9%86%C2%BB%20%D9%82%D8%A8%D9%84%20%D8%A7%D9%84%D8%B7%D9%84%D8%A8%3A" target="_blank" rel="noopener" data-ev="to_wa_ask" data-from="masr_form">💬 عندك سؤال قبل الطلب؟ كلّمنا على واتساب</a>
-  <form id="orderForm" novalidate>
-   <p style="margin:0 0 12px;color:var(--muted);font-size:.95rem">✍️ ثلاث خانات فقط… ونتواصل معك لنكمل باقي التفاصيل.</p>
-   <label>الاسم<input name="name" type="text" required autocomplete="name"></label>
-   <label>رقم الجوال (واتساب يُفضَّل)<input name="phone" type="tel" inputmode="numeric" placeholder="01XXXXXXXXX" required autocomplete="tel" dir="ltr"></label>
-   <label>المحافظة<select name="gov" id="gov" required><option value="">اختر المحافظة</option></select></label>
-   <details class="more-info" style="margin:6px 0 10px;border:1px dashed rgba(240,184,80,.35);border-radius:14px;padding:10px 14px">
-    <summary style="cursor:pointer;font-weight:700;color:var(--gold)">أضف العنوان الآن (اختياري) · أو نأخذه منك على الهاتف</summary>
-    <div class="two" style="margin-top:10px">
-     <label>المدينة / المنطقة<input name="city" type="text"></label>
-     <label>الكمية<select name="qty" id="qty"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
-    </div>
-    <label>العنوان بالتفصيل<textarea name="address" rows="2"></textarea></label>
-    <div class="two">
-     <label>علامة مميزة (اختياري)<input name="landmark" type="text"></label>
-     <label>جوال بديل (اختياري)<input name="phone2" type="tel" inputmode="numeric" placeholder="01XXXXXXXXX" dir="ltr"></label>
-    </div>
-    <div><div style="font-size:.85rem;color:var(--muted);margin-bottom:6px">طريقة الدفع عند الاستلام</div>
-     <div class="radio"><label><input type="radio" name="pay" value="كاش عند الاستلام" checked> كاش</label><label><input type="radio" name="pay" value="فودافون كاش عند الاستلام"> فودافون كاش</label></div></div>
-    <label>ملاحظات (اختياري)<input name="notes" type="text"></label>
-   </details>
-   <div class="sum" id="sum" aria-live="polite">
-    <div><span>الكتاب (شامل التوصيل)</span><span id="s-book">—</span></div>
-    <div class="tot"><span>الإجمالي عند الاستلام</span><span id="s-total">—</span></div>
-   </div>
-   <p class="consent" style="font-size:.85rem;color:var(--muted)">بالضغط على «تأكيد الطلب» توافق على مشاركة بياناتك مع دار إنجاز لغرض التوصيل فقط.</p>
-   <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-   <button class="btn" type="submit" id="submitBtn">تأكيد الطلب</button>
-   <p class="msg" id="orderMsg" role="status" aria-live="polite"></p>
-   <p class="note">بعد إرسال الطلب تتواصل معك دار إنجاز لتأكيده قبل الشحن. وللاستفسار: <a href="https://wa.me/201104807136" target="_blank" rel="noopener noreferrer" style="color:var(--gold);text-decoration:underline">دار إنجاز عبر واتساب</a>.</p>
-  </form>
-  <div id="done" class="ok hide">
-   <h3>وصلنا طلبك ✓</h3>
-   <p>رقم الطلب: <b id="d-id" dir="ltr"></b></p>
-   <p id="d-total" style="margin:6px 0 14px"></p>
-   <div style="margin:4px 0 16px;padding:14px;border:1px solid var(--line,rgba(240,184,80,.3));border-radius:14px"><b>📖 ابدأ القراءة الآن… اختر باباً كاملاً:</b><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px"><a class="dl" href="pdf/mominun.pdf" target="_blank" rel="noopener">المؤمنون</a><a class="dl" href="pdf/nour.pdf" target="_blank" rel="noopener">النور</a><a class="dl" href="pdf/hujurat.pdf" target="_blank" rel="noopener">الحجرات</a><a class="dl" href="pdf/ankabut.pdf" target="_blank" rel="noopener">العنكبوت</a><a class="dl" href="pdf/hadid.pdf" target="_blank" rel="noopener">الحديد</a></div><p style="margin-top:10px;font-size:.9rem;color:var(--muted)">🎁 والنسخة الإلكترونية كاملة تصلك على واتساب بعد استلام كتابك.</p></div><a href="https://whatsapp.com/channel/0029Vb7VnFiDeON8oPAWgK3i" target="_blank" rel="noopener" onclick="try{gtag('event','to_wa_channel',{from:'masr_done'});fbq('trackCustom','WaChannel')}catch(e){}" style="display:block;margin-top:14px;padding:12px;border:1px solid rgba(240,184,80,.45);border-radius:14px;color:#ffd98a;text-decoration:none;font-weight:700;text-align:center">🤍 تابع قناة اليقين على واتساب: جوابٌ جديد كل ٣ أيام</a>
-   <a id="d-wa" class="btn" target="_blank" rel="noopener noreferrer">أرسل تفاصيل الطلب لدار إنجاز عبر واتساب</a>
-   <p class="note">وصل طلبك إلى دار إنجاز وإلينا بالبريد، وستتواصل معك دار إنجاز لتأكيده قبل الشحن. زر الواتساب لتسريع المتابعة فقط.<br>للاستفسار عن طلبك: <a href="https://wa.me/201104807136" target="_blank" rel="noopener noreferrer" style="color:var(--gold);text-decoration:underline">دار إنجاز عبر واتساب</a>.</p>
-  </div>
+  <a class="btn" id="paper-wa" target="_blank" rel="noopener noreferrer" style="display:block;text-align:center;margin-top:8px">📦 اطلب النسخة الورقية على واتساب</a>
+  <p class="note">الزر يفتح محادثة واتساب مع فريق الكتاب: أرسل اسمك ورقم جوالك ومحافظتك والعنوان، ويُأكَّد طلبك هناك. الدفع عند الاستلام 600 جنيه شامل التوصيل لأي مكان في مصر.</p>
+  <p class="note">وللاستفسار عن طلبك أو متابعته: <a href="https://wa.me/966579269526" target="_blank" rel="noopener noreferrer" style="color:var(--gold);text-decoration:underline">فريق الكتاب على واتساب</a>.</p>
+  <div style="margin:10px 0 0;padding:14px;border:1px solid var(--line,rgba(240,184,80,.3));border-radius:14px"><b>📖 ابدأ القراءة الآن… اختر باباً كاملاً:</b><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px"><a class="dl" href="pdf/mominun.pdf" target="_blank" rel="noopener">المؤمنون</a><a class="dl" href="pdf/nour.pdf" target="_blank" rel="noopener">النور</a><a class="dl" href="pdf/hujurat.pdf" target="_blank" rel="noopener">الحجرات</a><a class="dl" href="pdf/ankabut.pdf" target="_blank" rel="noopener">العنكبوت</a><a class="dl" href="pdf/hadid.pdf" target="_blank" rel="noopener">الحديد</a></div><p style="margin-top:10px;font-size:.9rem;color:var(--muted)">🎁 والنسخة الإلكترونية كاملة تصلك على واتساب بعد استلام كتابك.</p></div>
  </section>
 
  <!-- الإلكتروني -->
@@ -117,25 +83,20 @@ footer{border-top:1px solid #ffffff10;padding:22px 0;font-size:.8rem;color:var(-
 const CFG={
   bookEGP:600, ebookUSD:6.99,
   ebookLink:'https://buy.stripe.com/bJe4gA8ZP3xwbEq9Lld3i1d?client_reference_id=yaqeen_ebook', // نفس رابط الموقع الرئيسي
-  enjazWA:'201104807136',               // واتساب إنجاز
-  endpoint:'https://formsubmit.co/ajax/aa0bf9dc41f22d0453be6ca64ffe2428', // رمز FormSubmit المشفّر (يُرسل إلى بريد الكتاب)
-  cc:'anjazllnshrwaltwzywaltrjmt@gmail.com',             // نسخة تلقائية لإنجاز
-  sheet:'',                                              // رابط Apps Script لجدول الطلبات المشترك (فارغ = معطّل)
-  sheetKey:'yq-orders-7c2f'                              // مفتاح بسيط يمنع الإرسال العشوائي للجدول
+  agentWA:'966579269526'                // واتساب الإيجنت: كل طلبات النسخة الورقية تذهب إليه مباشرة
 };
 /* مصدر الزيارة: يُحفظ أول UTM في الجلسة ليصل مع الطلب */
 const SRC=(()=>{try{const p=new URLSearchParams(location.search),s=p.get('utm_source');
   if(s){const v=[s,p.get('utm_campaign')].filter(Boolean).join(' / ');sessionStorage.setItem('yq_src',v);return v}
   return sessionStorage.getItem('yq_src')||(document.referrer?new URL(document.referrer).hostname:'مباشر')}catch(e){return ''}})();
-const GOV=['القاهرة','الجيزة','الإسكندرية','القليوبية','الشرقية','الدقهلية','الغربية','المنوفية','البحيرة','كفر الشيخ','دمياط','بورسعيد','الإسماعيلية','السويس','شمال سيناء','جنوب سيناء','الفيوم','بني سويف','المنيا','أسيوط','سوهاج','قنا','الأقصر','أسوان','الوادي الجديد','البحر الأحمر','مطروح'];
-const $=id=>document.getElementById(id), f=$('orderForm');
-GOV.forEach(g=>{const o=document.createElement('option');o.textContent=g;$('gov').appendChild(o)});
+const $=id=>document.getElementById(id);
 $('p-book').textContent=CFG.bookEGP;
-const fmt=n=>n.toLocaleString('en-US')+' جنيه';
-const ar2en=s=>s.replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d));
-function calc(){const q=+$('qty').value||1,total=CFG.bookEGP*q;
-  $('s-book').textContent=fmt(CFG.bookEGP)+(q>1?' × '+q:'');$('s-total').textContent=fmt(total);return{q,total}}
-$('gov').addEventListener('change',calc);$('qty').addEventListener('change',calc);calc();
+/* الطلب الورقي: زر واتساب إلى الإيجنت بدل الفورم (الفورم القديم توقّف) */
+(function(){const b=$('paper-wa');if(!b)return;
+ const msg='السلام عليكم، أبغى أطلب النسخة الورقية من «هندسة اليقين»: 600 جنيه شامل التوصيل، والدفع عند الاستلام.'+(SRC?'\nالمصدر: '+SRC:'');
+ b.href='https://wa.me/'+CFG.agentWA+'?text='+encodeURIComponent(msg);
+ b.addEventListener('click',()=>{if(window.gtag)gtag('event','paper_wa_order',{value:CFG.bookEGP,currency:'EGP'});if(window.fbq)fbq('track','Lead',{value:CFG.bookEGP,currency:'EGP',content_name:'paper_egypt_wa'});});
+})();
 
 /* زر الإلكتروني */
 (function(){const b=$('e-btn');
@@ -148,42 +109,6 @@ $('gov').addEventListener('change',calc);$('qty').addEventListener('change',calc
  if(loc&&loc!=='EG'){$('paper').classList.add('hide');$('paper-gate').classList.remove('hide')}
 }catch(e){}})();
 
-/* إرسال الطلب */
-f.addEventListener('submit',async e=>{
- e.preventDefault();const m=$('orderMsg');m.className='msg';
- const v=n=>f.elements[n].value.trim(), phone=ar2en(v('phone')).replace(/\D/g,''), phone2=ar2en(v('phone2')).replace(/\D/g,'');
- const c=calc();
- if(!v('name')||!v('gov')){m.className='msg err';m.textContent='فضلاً اكتب اسمك واختر محافظتك.';return}
- if(!/^01[0125]\d{8}$/.test(phone)){m.className='msg err';m.textContent='رقم الجوال غير صحيح، مثال: 01012345678';return}
- if(phone2&&!/^01[0125]\d{8}$/.test(phone2)){m.className='msg err';m.textContent='الجوال البديل غير صحيح.';return}
- if(f.elements._honey.value)return;
- const id='YQ-'+new Date().toISOString().slice(2,10).replace(/-/g,'')+'-'+Math.random().toString(36).slice(2,6).toUpperCase();
- const pay=f.elements.pay.value;
- const lines=[`طلب جديد — النسخة الورقية (مصر)`,`رقم الطلب: ${id}`,`الكتاب: هندسة اليقين (ورقي) × ${c.q}`,
-  `الاسم: ${v('name')}`,`الجوال: ${phone}`+(phone2?` / بديل: ${phone2}`:''),
-  `المحافظة: ${v('gov')}`+(v('city')?` — ${v('city')}`:''),`العنوان: ${v('address')||'⚠️ يُستكمل هاتفياً مع المشتري'}`+(v('landmark')?` (علامة: ${v('landmark')})`:''),
-  `طريقة الدفع: ${pay}`,`المطلوب عند الاستلام: ${c.total} جنيه (شامل التوصيل لأي مكان في مصر)`]
-  .concat(v('notes')?[`ملاحظات: ${v('notes')}`]:[]);
- const text=lines.join('\n');
- const b=$('submitBtn');b.disabled=true;m.textContent='جارٍ إرسال الطلب…';
- try{
-  const r=await fetch(CFG.endpoint,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
-   body:JSON.stringify({_subject:`طلب جديد ${id} — هندسة اليقين (ورقي/مصر)`,_cc:CFG.cc,_captcha:'false',_template:'table',
-    'رقم الطلب':id,'الاسم':v('name'),'الجوال':phone,'جوال بديل':phone2||'—','المحافظة':v('gov'),'المدينة/المنطقة':v('city')||'—',
-    'العنوان':v('address')||'⚠️ يُستكمل هاتفياً مع المشتري','علامة مميزة':v('landmark')||'—','الكمية':c.q,'طريقة الدفع':pay,
-    'السعر':'600 جنيه للنسخة شامل التوصيل','المطلوب عند الاستلام':c.total+' جنيه','ملاحظات':v('notes')||'—','المصدر':SRC||'—','ملخص':text})});
-  if(!r.ok)throw 0;
-  if(CFG.sheet){try{fetch(CFG.sheet,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},
-   body:JSON.stringify({key:CFG.sheetKey,id,name:v('name'),phone,phone2,gov:v('gov'),city:v('city')||'—',address:v('address')||'يُستكمل هاتفياً',
-    landmark:v('landmark'),qty:c.q,pay,total:c.total+' جنيه',notes:v('notes'),src:SRC})})}catch(_){}}
-  f.classList.add('hide');$('done').classList.remove('hide');$('d-id').textContent=id;
-  $('d-total').textContent=`المطلوب عند الاستلام: ${fmt(c.total)} (${pay.replace(' عند الاستلام','')})`;
-  $('d-wa').href='https://wa.me/'+CFG.enjazWA+'?text='+encodeURIComponent(text);
-  if(window.gtag)gtag('event','generate_lead',{value:c.total,currency:'EGP',method:'paper_cod_egypt'});
-  if(window.fbq)fbq('track','Lead',{value:c.total,currency:'EGP',content_name:'paper_egypt'});
-  window.scrollTo({top:$('paper').offsetTop-20,behavior:'smooth'});
- }catch(_){m.className='msg err';m.textContent='تعذّر إرسال الطلب. حاول مرة أخرى أو راسلنا على واتساب.';b.disabled=false}
-});
 
 /* فودافون كاش للإلكتروني */
 (function(){const o=document.getElementById('vc-open'),box=document.getElementById('vc');if(!o)return;
